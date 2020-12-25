@@ -10,7 +10,7 @@
 server.port = 1500 (you can set it to whatever you want, it should be the same as you specified on the oAuth page)
 security.basic.enabled = false
 
-# if you have your own mongodb database, uncomment the next line and paste your mongodb uri
+# if you have your own mongodb database hosted online (like MongoDB cluster or Heroku), uncomment the next line and paste your mongodb uri
 # spring.data.mongodb.uri = uri
 
 # if you don't have your own db, proceed to the next step
