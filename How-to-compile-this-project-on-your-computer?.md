@@ -1,4 +1,4 @@
-1. Navigate [here](https://github.com/settings/developers) and create your own oAuth app. 
+1. Navigate **[here](https://github.com/settings/developers)** and create your own oAuth app. 
 2. There, `Homepage URL` should look like this: `http://localhost:1500/` **<- you can choose any port**
 3. `Authorization callback URL` should look the same as `Homepage URL`
 4. Then, copy two required fields from your oAuth app: `clientID` & `clientSecret`
@@ -11,8 +11,9 @@ server.port = 1500 (you can set it to whatever you want, it should be the same a
 security.basic.enabled = false
 
 # if you have your own mongodb database, uncomment the next line and paste your mongodb uri
-# if you don't have your own db, proceed to the next step
 # spring.data.mongodb.uri = uri
+
+# if you don't have your own db, proceed to the next step
 
 # here you paste your clientID & clientSecret from your oAuth app
 security.oauth2.client.clientId=clientID
@@ -29,9 +30,9 @@ spring.jackson.serialization.indent_output=true
 ```
 
 8. If you don't have your own mongodb uri, you should do the following in order to work on GitPals on your PC:
-If you don't have mongodb installed on your pc, download it [here](https://docs.mongodb.com/manual/installation/#mongodb-community-edition-installation-tutorials)
+If you don't have mongodb installed on your pc, download it **[here](https://docs.mongodb.com/manual/installation/#mongodb-community-edition-installation-tutorials)**
 If it is installed, do the following - using your command prompt type this command:
 `mongod --dbpath=PATH`, where `PATH` is any path on your PC where you want the db to be located
 for instance, I use `mongod --dbpath=D:\database`
 
-Finally, you can start the app with the main file `src/main/java/com/moople/gitpals/MainApplication/MainApplication.java` and open `localhost:/PORT` in your browser, where `PORT`is what you specified in `application.properties`
+Finally, you can start the app with the main file `src/main/java/com/moople/gitpals/MainApplication/MainApplication.java` and open `localhost:/PORT` in your browser, where `PORT`is what you specified in `application.properties` and `oAuth page on GitHub`
