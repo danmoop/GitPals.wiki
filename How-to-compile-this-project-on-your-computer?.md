@@ -36,3 +36,11 @@ If it is installed, do the following - using your command prompt type this comma
 for instance, I use `mongod --dbpath=D:\database`
 
 Finally, you can start the app with the main file `src/main/java/com/moople/gitpals/MainApplication/MainApplication.java` and open `localhost:/PORT` in your browser, where `PORT`is what you specified in `application.properties` and `oAuth page on GitHub`
+
+Executing file - GitPals/src/main/java/com/moople/gitpals/MainApplication.java
+
+Service folder contains classes that act as a logic part of the project. Service classes manipulate with the database and user's input, therefore, services execute such operations as publishing your project, writing comments, filling information about yourself in the dashboard, searching, etc. Both Web version and API use services to access the database.
+
+Controller folder contains files that connects user's requests with the service files. For instance, user sends a request to get a list of projects with specific requirement (like C++ or Java), therefore, controller class will request service class to give the user that information. Again, service files do all the heavy business, controller simply tells service what exactly the user wants.
+
+Model folder contains files that have information about each object (document schemas), like User, Project, Comment, Notification, etc. Each of those files describe themselves (like User class has fields like username, list of created projects and so on. Same procedure is true for each class located in this folder)
